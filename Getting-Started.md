@@ -1,4 +1,3 @@
-# Getting Started #
 ## Create a test script ##
 
 The format for Exactor test scripts is plain ascii text.
