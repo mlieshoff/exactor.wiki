@@ -8,6 +8,6 @@ Customers or testers write acceptance tests using a simple plain text format.
 
 Programmers write the commands specified by the customer tests and connect them to the application being tested.
 
-## Our CI ##
+## Continuous integration ##
 
 https://travis-ci.org/mlieshoff/exactor
